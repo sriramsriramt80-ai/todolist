@@ -1,0 +1,202 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#maindivv{
+    width: 600px;
+    border-radius: 6px;
+    box-shadow: 0 10px 25px rgb(0, 0,0,0.15);
+}
+.logindivv{
+    background: linear-gradient(to right,#f6a192,#ef6f6c);
+    color: aliceblue;
+    padding: 20px;
+}
+.userdivv{
+    background-color: antiquewhite;
+    padding: 20px;
+    padding-bottom: 120px;
+
+
+
+}
+.userdivv input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    border-radius: 100px;
+    border: 1px solid #ccc;
+
+}
+.userdivv input[type="submit"]{
+    background-color: #ef6f6c;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 100px;
+    width: fit-content;
+    width: 20%;
+
+}
+
+.a{
+    text-decoration: none;
+    color: black;
+}
+.a:hover{
+    color: red;
+}
+/* listpage */
+.mandivv{
+    width: 600px;
+    border-radius: 6px;
+    box-shadow: 0 10px 25px rgb(0, 0,0,0.15);
+}
+.headerdivv{
+    background: linear-gradient(to right,#f6a192,#ef6f6c);
+    color: aliceblue;
+    padding: 20px;
+}
+.searchdivv{
+    background-color: antiquewhite;
+    padding: 20px;
+}
+.searchdivv input[type="text"]{
+    width: 75%;
+    padding: 10px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    border-radius: 100px;
+    border: 1px solid #ccc;
+
+}
+.searchdivv input[type="submit"]{
+    background-color: #ef6f6c;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 100px;
+    width: fit-content;
+    width: 15%;
+    padding: 9px;
+}
+.workdivv{
+    background-color: antiquewhite;
+    padding: 20px;
+}
+.workdivv ul{
+    list-style-type: none;
+}
+.workdivv ul li{
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+.workdivv ul li a{
+    text-decoration: none;
+    color: black;
+
+}
+.workdivv ul li a:hover{
+    color: red;
+}
+.headerdivv a{
+    text-decoration: none;
+    color: black;
+}
+.headerdivv a:hover{
+    color: red;
+}
+/* formpage */
+.maindiv{
+    width: 600px;
+    border-radius: 6px;
+    box-shadow: 0 10px 25px rgb(0, 0,0,0.15);
+}
+.headerdivv{
+    background: linear-gradient(to right,#f6a192,#ef6f6c);
+    color: aliceblue;
+    padding: 20px;
+}
+
+.formdivv{
+    background-color: antiquewhite;
+    padding: 20px;
+}
+.formdivv form{
+    display: flex;
+    flex-direction: column;
+}
+.formdivv form label{
+    margin-bottom: 5px;
+}
+.formdivv form input[type="text"],
+.formdivv form textarea{
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+
+}
+.formdivv form input[type="submit"]{
+    background-color: #ef6f6c;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 100px;
+    width: fit-content;
+    padding: 10px 20px;
+}
+.formdivv form input[type="submit"]:hover{
+    background-color: #f6a192;
+}
+/* deletepage */
+.deletedivv{
+    background-color: antiquewhite;
+    padding: 20px;
+}
+.deletedivv form{
+    display: flex;
+    flex-direction: column;
+}
+.deletedivv form p{
+    margin-bottom: 20px;
+}
+.deletedivv form input[type="submit"]{
+    background-color: #ef6f6c;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 100px;
+    width: fit-content;
+    padding: 10px 20px;
+
+}
+.deletedivv form input[type="submit"]:hover{
+    background-color: #f6a192;
+}
+div a{
+    text-decoration: none;
+    color: black;
+}   
+div a:hover{
+    color: red;
+}
+
+
+
+
+
+
+
+
+
+
