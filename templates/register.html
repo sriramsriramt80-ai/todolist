@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static './css/style.css' %}">
+</head>
+<body>
+    <div id="maindivv">
+        <div class="logindivv">
+            <h1>Register</h1>
+        </div>
+        <div class="userdivv">
+            <form action="" method="POST">
+                {% csrf_token %}
+                <input placeholder="UserName" name="username"><br>
+                <input type="password" placeholder="PassWord" name="password"><br>
+                <input type="password" placeholder="Confirm PassWord" name="confirm_password"><br>
+                    <p style="color: red;">{{ error }}</p><br>
+                <input type="submit" value="Register"><br>
+            <p>Aleardy have an account? <a href="{% url 'login' %}" class="a">Login</a></p>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
